@@ -1,0 +1,10 @@
+torch>=2.6
+torchvision>=0.21
+diffusers==0.38.0
+transformers>=4.57,<6
+accelerate>=1.5,<2
+huggingface_hub>=0.34,<2
+safetensors>=0.4
+Pillow>=10
+pyarrow>=14
+tqdm>=4.66
